@@ -1,0 +1,48 @@
+# Database configuration file (IMPORTANT!)
+conn/config.php
+config.php
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Database files
+*.sql
+*.sqlite
+*.db
+
+# Logs
+*.log
+logs/
+error_log
+
+# Uploaded files (if you add file upload later)
+uploads/
+temp/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Session files
+sessions/
+
+# Cache
+cache/
+*.cache
